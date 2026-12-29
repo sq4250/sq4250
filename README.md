@@ -1,7 +1,3 @@
-# sq4250
-
-浙江工业大学自动化专业 2027 届本科。
-
 ## 项目
 
 - [rl-pipeline](https://github.com/sq4250/rl-pipeline)：阿克曼小车的强化学习路径规划器，从训练、蒸馏到 MCU 权重导出。
