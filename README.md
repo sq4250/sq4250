@@ -14,7 +14,7 @@
 - 将 76.7K 参数教师策略蒸馏为 8.99K 参数学生网络，学生网络使用 ReLU 适配 MCU，并将输入归一化合并进第一层，导出 C 权重供 MCU 调用。
 - 技术分享：[B站视频](https://www.bilibili.com/video/BV1RtbS6METf/)
 
-### 空地协同智能车系统 — 飞控软件与状态估计
+### [空地协同智能车系统](https://github.com/sq4250/ackermann-uav-showcase) — 飞控软件与状态估计
 
 - 团队项目，负责软件总体集成与联调，以及飞控状态估计、视觉坐标处理、强化学习规划器接入和双核通信调试。
 - 使用 EKF/IEKF 融合 IMU、ToF 和视觉数据；实现四元数 EKF、卡方门控、ToF 安装角标定和 ZYZ 相机模型。
@@ -38,4 +38,4 @@
 
 - GitHub：[sq4250](https://github.com/sq4250)
 - 技术分享：[B站视频](https://www.bilibili.com/video/BV1RtbS6METf/)
-- 项目：[rl-pipeline](https://github.com/sq4250/rl-pipeline) · [beta](https://github.com/sq4250/beta) · [schuk](https://github.com/sq4250/schuk)
+- 项目：[rl-pipeline](https://github.com/sq4250/rl-pipeline) · [空地协同展示](https://github.com/sq4250/ackermann-uav-showcase) · [beta](https://github.com/sq4250/beta) · [schuk](https://github.com/sq4250/schuk)
